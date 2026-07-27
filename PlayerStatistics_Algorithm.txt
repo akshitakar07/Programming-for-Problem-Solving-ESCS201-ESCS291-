@@ -1,0 +1,15 @@
+QUESTION:
+Maintain statistics of 20 players. Calculate: batting average, strike rate, highest scorer, orange cap, purple cap, team ranking. Build a C program for the above case.
+
+ALGORITHM:
+1. Start.
+2. Define Player structure with fields: name, runs, balls, outs, wickets, team, batting_avg, strike_rate.
+3. Input details for 20 players.
+4. For each player calculate:
+   - Batting Average = runs / (outs > 0 ? outs : 1)
+   - Strike Rate = (runs / balls) * 100
+5. Find player with maximum runs -> Orange Cap winner / Highest Scorer.
+6. Find player with maximum wickets -> Purple Cap winner.
+7. Aggregate total runs per team to rank teams.
+8. Output player stats, Orange Cap, Purple Cap, and Team Rankings.
+9. Stop.

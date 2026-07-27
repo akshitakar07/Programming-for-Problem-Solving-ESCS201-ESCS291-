@@ -1,0 +1,17 @@
+QUESTION:
+Maintain books, issue records, return records, fine calculation, overdue report, author-wise search, title-wise search. Build a C program for the above case.
+
+ALGORITHM:
+1. Start.
+2. Define Book structure (id, title, author, is_issued, issue_days).
+3. Display Menu:
+   1. Add Book
+   2. Issue Book
+   3. Return Book & Calculate Fine (e.g. Rs 5/day overdue past 14 days)
+   4. Overdue Report
+   5. Author-wise Search
+   6. Title-wise Search
+   7. Exit
+4. Execute requested operational choice.
+5. Repeat until exit.
+6. Stop.

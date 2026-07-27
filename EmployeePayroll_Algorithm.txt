@@ -1,0 +1,15 @@
+QUESTION:
+For 100 employees calculate HRA, DA, PF, Income Tax, Gross Salary, Net Salary. Generate department-wise payroll report. Build a C program for the above case.
+
+ALGORITHM:
+1. Start.
+2. Define Employee structure with id, name, dept, basic_salary, hra, da, pf, tax, gross, net.
+3. For each employee (up to N):
+   a. Read basic salary and department.
+   b. Calculate HRA (20% of basic), DA (10% of basic), PF (12% of basic).
+   c. Gross Salary = basic + HRA + DA.
+   d. Calculate Income Tax (e.g. 5% of gross if gross > 50000 else 0).
+   e. Net Salary = Gross - PF - Tax.
+4. Aggregate department-wise total net salary.
+5. Output employee payroll details and department-wise summary report.
+6. Stop.

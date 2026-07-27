@@ -1,0 +1,17 @@
+QUESTION:
+A school wants to automate grade calculation. Accept marks in five subjects and calculate the total, percentage, and grade. Build a C program for the above case.
+
+ALGORITHM:
+1. Start.
+2. Read marks for 5 subjects: mark1, mark2, mark3, mark4, mark5.
+3. Calculate Total = mark1 + mark2 + mark3 + mark4 + mark5.
+4. Calculate Percentage = Total / 5.0.
+5. Determine Grade based on Percentage:
+   - If Percentage >= 90: Grade = 'A+'
+   - Else if Percentage >= 80: Grade = 'A'
+   - Else if Percentage >= 70: Grade = 'B'
+   - Else if Percentage >= 60: Grade = 'C'
+   - Else if Percentage >= 50: Grade = 'D'
+   - Else: Grade = 'F'
+6. Display Total, Percentage, and Grade.
+7. Stop.

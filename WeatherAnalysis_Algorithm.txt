@@ -1,0 +1,13 @@
+QUESTION:
+Store 365-day temperature. Generate: hottest week, coldest month, rainfall analysis, average temperature, abnormal weather alert. Build a C program for the above case.
+
+ALGORITHM:
+1. Start.
+2. Read 365 temperature readings into array temp[365] and rainfall into rainfall[365].
+3. Calculate average annual temperature = sum(temp) / 365.
+4. Calculate 7-day rolling average to find the hottest week.
+5. Calculate monthly average temperatures to find the coldest month.
+6. Calculate total annual rainfall and identify heaviest rainfall days.
+7. Flag abnormal weather alerts if temp > 45C or temp < 2C.
+8. Output weather statistics.
+9. Stop.

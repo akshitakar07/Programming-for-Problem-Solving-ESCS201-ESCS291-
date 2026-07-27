@@ -1,0 +1,18 @@
+QUESTION:
+Develop a banking application supporting: create account, deposit, withdraw, interest calculation, account search, monthly statement generation, transaction history.
+
+ALGORITHM:
+1. Start.
+2. Define Structure Account (acc_no, name, balance, transactions array).
+3. Display menu with choices:
+   1. Create Account
+   2. Deposit
+   3. Withdraw
+   4. Calculate Interest
+   5. Search Account
+   6. Generate Monthly Statement
+   7. Transaction History
+   8. Exit
+4. Perform chosen option using switch case.
+5. Repeat until user exits.
+6. Stop.

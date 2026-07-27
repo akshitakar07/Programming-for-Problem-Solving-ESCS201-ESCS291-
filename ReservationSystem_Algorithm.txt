@@ -1,0 +1,17 @@
+QUESTION:
+Develop a reservation system having seat availability, booking, cancellation, waiting list, ticket generation, fare calculation based on age.
+
+ALGORITHM:
+1. Start.
+2. Initialize total seats available (e.g. 5) and waiting list count.
+3. Display Menu:
+   1. Check Seat Availability
+   2. Book Ticket (Calculate fare based on age: <12 -> 50% discount, >=60 -> 30% discount)
+   3. Cancel Ticket
+   4. View Waiting List
+   5. Exit
+4. Execute user choice.
+5. If seats available > 0, assign seat; else add passenger to waiting list.
+6. Print ticket details on successful booking.
+7. Repeat until exit.
+8. Stop.

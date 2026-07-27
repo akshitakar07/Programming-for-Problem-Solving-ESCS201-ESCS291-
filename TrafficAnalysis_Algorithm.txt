@@ -1,0 +1,12 @@
+QUESTION:
+Store hourly vehicle count for 30 days. Calculate: busiest hour, busiest day, average traffic, congestion level, predict next day's traffic using moving average.
+
+ALGORITHM:
+1. Start.
+2. Read 24 hourly vehicle counts for 30 days into 2D array traffic[30][24].
+3. Find maximum count in traffic matrix -> Busiest Hour and Day.
+4. Sum all counts to calculate overall average traffic.
+5. Classify congestion level based on average traffic (High, Medium, Low).
+6. Calculate moving average of total daily traffic over last N days to predict next day's traffic.
+7. Output analysis results.
+8. Stop.

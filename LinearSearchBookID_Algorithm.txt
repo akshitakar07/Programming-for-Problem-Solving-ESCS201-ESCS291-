@@ -1,0 +1,16 @@
+QUESTION:
+Store 20 book IDs and search a given book using Linear Search. Develop a C program for the above case.
+
+ALGORITHM:
+1. Start.
+2. Declare an array book_ids of size 20 and a target book_id variable.
+3. Read 20 book IDs from the user.
+4. Read the target book ID to search.
+5. Initialize found flag to 0.
+6. For index i from 0 to 19:
+   - If book_ids[i] equals target:
+     - Print found message with position i + 1.
+     - Set found flag to 1.
+     - Break out of loop.
+7. If found flag is 0, print "Book ID not found".
+8. Stop.

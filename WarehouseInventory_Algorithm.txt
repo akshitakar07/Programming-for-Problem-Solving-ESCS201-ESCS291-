@@ -1,0 +1,14 @@
+QUESTION:
+Maintain warehouse inventory. Automatically reorder products, identify fast-moving products, calculate stock valuation, predict shortage. Build a C program for the above case.
+
+ALGORITHM:
+1. Start.
+2. Define Product structure with id, name, stock_qty, unit_price, reorder_level, sales_rate.
+3. For each product in inventory:
+   - Read details.
+   - Stock Valuation = stock_qty * unit_price.
+   - If stock_qty < reorder_level -> Trigger Automatic Reorder.
+   - If sales_rate > threshold -> Mark as Fast-Moving Product.
+   - Predict shortage days = stock_qty / sales_rate.
+4. Output inventory report with valuations, alerts, and fast-moving product listings.
+5. Stop.

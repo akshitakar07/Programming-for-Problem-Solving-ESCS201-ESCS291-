@@ -1,0 +1,20 @@
+QUESTION:
+Maintain candidate details. Generate:
+- winner
+- NOTA percentage
+- constituency report
+- vote percentage
+- margin of victory.
+Develop a C program for the above case.
+
+ALGORITHM:
+1. Start.
+2. Input total candidates and total votes cast (including NOTA).
+3. For each candidate, read name and votes received. Read NOTA votes.
+4. Calculate total valid votes.
+5. Calculate NOTA percentage = (NOTA votes / total votes) * 100.
+6. For each candidate, calculate vote percentage = (candidate votes / total votes) * 100.
+7. Find candidate with maximum votes (winner) and second maximum (runner-up).
+8. Calculate margin of victory = winner votes - runner-up votes.
+9. Display constituency report including winner, vote percentages, NOTA percentage, and margin of victory.
+10. Stop.

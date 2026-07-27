@@ -1,0 +1,14 @@
+QUESTION:
+Store monthly electricity consumption of 200 consumers. Generate: highest consumer, subsidy eligibility, overload warning, average consumption, tariff category. Build a C program for the above case.
+
+ALGORITHM:
+1. Start.
+2. Store monthly units consumed for 200 consumers.
+3. Identify consumer with maximum units (Highest Consumer).
+4. Compute total units and calculate Average Consumption.
+5. For each consumer:
+   - Check if units < 100 -> Eligible for Subsidy.
+   - Check if units > 500 -> Overload Warning.
+   - Categorize tariff (Domestic, Commercial, Industrial).
+6. Output detailed analysis report.
+7. Stop.

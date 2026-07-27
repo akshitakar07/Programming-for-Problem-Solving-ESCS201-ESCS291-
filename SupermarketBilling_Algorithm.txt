@@ -1,0 +1,14 @@
+QUESTION:
+A supermarket has 50 products. Develop a program to accept product code, product name, quantity, unit price, GST category (5%, 12%, 18%).
+
+ALGORITHM:
+1. Start.
+2. Define Product structure with code, name, quantity, unit_price, gst_rate, total_cost.
+3. Read total products N (up to 50).
+4. For each product:
+   - Read product code, name, quantity, unit price, and GST slab (5, 12, or 18).
+   - Calculate Subtotal = quantity * unit_price.
+   - Calculate GST Amount = Subtotal * (gst_rate / 100).
+   - Total Cost = Subtotal + GST Amount.
+5. Display itemized bill and total bill amount.
+6. Stop.
