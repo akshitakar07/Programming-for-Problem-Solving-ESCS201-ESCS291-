@@ -12,7 +12,7 @@ This repository contains C programming assignments designed to build practical p
 
 4. Then type **./a.out**, and then press Enter to execute successfully.
 
-### Program Descriptions
+# Program Descriptions
 
  1. **Grade Calculator**
    Accepts marks across five subjects to compute total scores, overall percentage, and corresponding academic grades. It implements basic standard arithmetic operations and nested conditional decision trees.
